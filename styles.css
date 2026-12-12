@@ -244,7 +244,7 @@ div.lang-en { display: block !important; }
 .research-entry h3 { margin: 0 0 8px; font-family: var(--serif); font-size: 20px; font-weight: 600; }
 .research-entry p { margin: 0; color: var(--muted); }
 
-.bibliography { margin: 0; padding: 0; list-style: none; counter-reset: papers 11; }
+.bibliography { margin: 0; padding: 0; list-style: none; counter-reset: papers 12; }
 .bibliography li {
   position: relative;
   min-height: 55px;
@@ -418,6 +418,8 @@ div.lang-en { display: block !important; }
 .bibliography li p { font-family: var(--serif); font-size: 15px; line-height: 1.62; }
 .paper-link { color: var(--text); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--link) 45%, transparent); text-underline-offset: 3px; }
 .paper-link:hover { color: var(--link); text-decoration-color: var(--link); }
+.paper-pdf { display: inline-block; margin-left: 5px; padding: 0 5px; border: 1px solid color-mix(in srgb, var(--link) 45%, transparent); border-radius: 3px; color: var(--link); font-family: var(--sans); font-size: 11px; font-weight: 600; line-height: 1.5; text-decoration: none; vertical-align: 1px; }
+.paper-pdf:hover { border-color: var(--link); text-decoration: none; }
 .publication-note { margin: -4px 0 15px 54px; color: var(--muted); font-size: 12px; }
 .inline-link { display: inline-block; margin-left: 54px; padding-bottom: 2px; border-bottom: 1px solid color-mix(in srgb, var(--link) 40%, transparent); font-size: 13px; }
 .inline-link:hover { text-decoration: none; border-color: var(--link); }
